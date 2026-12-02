@@ -1,0 +1,6 @@
+module_define = "Definition game"
+define_prompt = "Define %s (%s) in your own words. Reply with $define.rate %s <your definition>."
+define_unknown = "Unknown term code. Use $define to draw a term."
+define_empty = "Enter a definition of 1–600 characters."
+define_unavailable = "The AI judge cannot score this right now. No points awarded. Try the same answer again later."
+define_result = "AI judge: %s/10 – %s"

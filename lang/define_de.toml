@@ -1,0 +1,6 @@
+module_define = "Definitionsspiel"
+define_prompt = "Definiere „%s“ (%s) mit eigenen Worten. Antworte mit $define.rate %s <deine Definition>."
+define_unknown = "Unbekannter Begriffscode. Mit $define bekommst du einen Begriff."
+define_empty = "Schreib eine Definition mit 1–600 Zeichen."
+define_unavailable = "Die KI-Jury kann gerade nicht werten. Keine Punkte vergeben. Versuch dieselbe Antwort später noch einmal."
+define_result = "KI-Jury: %s/10 – %s"
