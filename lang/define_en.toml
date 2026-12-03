@@ -1,4 +1,7 @@
-module_define = "Definition game"
+module_define = "Define"
+
+mt_define_overview = "defines"
+md_define_overview = "Overview of define"
 define_prompt = "Define %s (%s) in your own words. Reply with $define.rate %s <your definition>."
 define_unknown = "Unknown term code. Use $define to draw a term."
 define_empty = "Enter a definition of 1–600 characters."
